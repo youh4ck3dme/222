@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Ikona sťahovania">
+  <rect width="192" height="192" rx="32" fill="#1f75fe" />
+  <path d="M48 100h52l10 20h34l0.5-30h-24l-14-26H64z" fill="#fff" opacity="0.9" />
+  <circle cx="76" cy="140" r="14" fill="#0d1b2a" />
+  <circle cx="76" cy="140" r="7" fill="#fff" />
+  <circle cx="138" cy="140" r="14" fill="#0d1b2a" />
+  <circle cx="138" cy="140" r="7" fill="#fff" />
+  <path d="M60 70h48" stroke="#fff" stroke-width="8" stroke-linecap="round" />
+</svg>
