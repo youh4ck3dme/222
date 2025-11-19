@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Open Graph náhľad">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1b2a" />
+      <stop offset="100%" stop-color="#163d77" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <circle cx="1050" cy="110" r="160" fill="#1f75fe" opacity="0.3" />
+  <circle cx="950" cy="520" r="90" fill="#1f75fe" opacity="0.2" />
+  <text x="80" y="180" font-size="72" font-family="'Inter','Segoe UI',sans-serif" fill="#fff" font-weight="700">
+    Bratislava Sťahovanie
+  </text>
+  <text x="80" y="260" font-size="44" font-family="'Inter','Segoe UI',sans-serif" fill="#9fd1ff">
+    Optimalizované Next.js PWA pre Google.sk
+  </text>
+  <rect x="80" y="320" width="1040" height="220" rx="32" fill="#1f75fe" opacity="0.9" />
+  <text x="120" y="390" font-size="40" font-family="'Inter','Segoe UI',sans-serif" fill="#fff">
+    • LCP &lt; 2.5 s   • Offline ready   • Lokalizácia SK/EN
+  </text>
+  <text x="120" y="450" font-size="34" font-family="'Inter','Segoe UI',sans-serif" fill="#e3f0ff">
+    Kompletná SEO + obsahová stratégia pre hyper-local služby
+  </text>
+</svg>

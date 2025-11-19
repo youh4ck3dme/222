@@ -1,0 +1,38 @@
+const withPWA = require('next-pwa')({
+  dest: 'public',
+  disable: process.env.NODE_ENV === 'development',
+  register: true,
+  skipWaiting: true,
+  runtimeCaching: [
+    {
+      urlPattern: /^https?.*/i,
+      handler: 'NetworkFirst',
+      options: {
+        cacheName: 'https-cache',
+        networkTimeoutSeconds: 10,
+        expiration: {
+          maxEntries: 200,
+          maxAgeSeconds: 60 * 60 * 24
+        },
+        cacheableResponse: {
+          statuses: [0, 200]
+        }
+      }
+    }
+  ]
+});
+
+const nextConfig = {
+  reactStrictMode: true,
+  swcMinify: true,
+  compress: true,
+  i18n: {
+    locales: ['sk', 'en'],
+    defaultLocale: 'sk'
+  },
+  images: {
+    formats: ['image/avif', 'image/webp']
+  }
+};
+
+module.exports = withPWA(nextConfig);
