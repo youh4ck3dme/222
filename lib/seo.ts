@@ -31,40 +31,34 @@ export const defaultSeo: DefaultSeoProps = {
 export const buildCanonical = (path: string): string => `${siteUrl}${path}`;
 
 export const getLocalBusinessJsonLd = () => ({
-  '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
+  type: 'MovingCompany',
+  id: `${siteUrl}/#localbusiness`,
   name: 'Bratislava Sťahovanie',
+  description: 'Profesionálne sťahovanie bytov, domov a kancelárií v Bratislave a okolí.',
   url: siteUrl,
-  image: `${siteUrl}/icons/maskable-512.svg`,
+  images: [`${siteUrl}/icons/maskable-512.svg`],
   telephone: '+421-900-123-456',
   address: {
-    '@type': 'PostalAddress',
+    streetAddress: 'Panská 1',
     addressLocality: 'Bratislava',
     addressRegion: 'Bratislavský kraj',
     postalCode: '811 01',
-    streetAddress: 'Panská 1'
+    addressCountry: 'SK'
   },
-  openingHoursSpecification: [
+  openingHours: [
     {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
       opens: '08:00',
-      closes: '20:00'
+      closes: '20:00',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']
     }
   ],
   sameAs: ['https://www.facebook.com/stahovanieba', 'https://www.instagram.com/stahovanieba']
 });
 
 export const getFaqJsonLd = (faq: { question: string; answer: string }[]) => ({
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
   mainEntity: faq.map(({ question, answer }) => ({
-    '@type': 'Question',
-    name: question,
-    acceptedAnswer: {
-      '@type': 'Answer',
-      text: answer
-    }
+    questionName: question,
+    acceptedAnswerText: answer
   }))
 });
 
