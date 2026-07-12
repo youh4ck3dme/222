@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import { memo } from 'react';
 import { useTranslation } from 'next-i18next';
@@ -22,9 +23,9 @@ const HeroComponent = () => {
           <li>TBT &lt; 200ms s memoizovanými komponentmi</li>
           <li>Automatická sitemap, robots.txt a štruktúrované dáta</li>
         </ul>
-        <a href="/kontakt" style={{ background: 'var(--brand)', color: '#fff', padding: '0.75rem 1.5rem', borderRadius: '0.5rem' }}>
+        <Link href="/kontakt" style={{ background: 'var(--brand)', color: '#fff', padding: '0.75rem 1.5rem', borderRadius: '0.5rem', display: 'inline-block' }}>
           {t('hero.cta')}
-        </a>
+        </Link>
       </div>
       <div>
         <Image
