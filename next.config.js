@@ -26,6 +26,9 @@ const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
   compress: true,
+  eslint: {
+    dirs: ['pages', 'components', 'lib', 'data']
+  },
   i18n: {
     locales: ['sk', 'en'],
     defaultLocale: 'sk'
