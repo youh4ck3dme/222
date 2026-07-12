@@ -21,7 +21,7 @@ export interface PricingFaqItem {
 }
 
 export const pricingHeroImage =
-  'https://images.unsplash.com/photo-1554224155-6726b3ff84f4?auto=format&fit=crop&w=1200&q=80';
+  'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1200&q=80';
 
 export const pricingHeroAlt = 'Kalkulácia ceny sťahovania bytu v Bratislave';
 

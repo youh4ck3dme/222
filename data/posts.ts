@@ -62,7 +62,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Koľko zaplatíte za sťahovanie 1–4 izbového bytu v Bratislave? Transparentný rozpis cien a skrytých poplatkov.',
     date: '2024-02-02',
     keywords: ['cenník sťahovania bratislava', 'sťahovanie bytu cena', 'koľko stojí sťahovanie'],
-    image: unsplash('photo-1502672265066-eed3a600286e'),
+    image: unsplash('photo-1570129477492-45c003edd2be'),
     imageAlt: 'Obývacia izba bytu v Bratislave pripravená na sťahovanie',
     readingTime: 7,
     sections: [
@@ -180,7 +180,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Plánujete sťahovanie z Bratislavy do Viedne? Všetko o colných formalitách, dokumentoch a cenách prepravy.',
     date: '2024-02-06',
     keywords: ['sťahovanie bratislava viedeň', 'sťahovanie do zahraničia', 'medzinárodné sťahovanie'],
-    image: unsplash('photo-1469851683086-b6be5585179'),
+    image: unsplash('photo-1558618666-fcd25c85cd64'),
     imageAlt: 'Cesta z Bratislavy do zahraničia — medzinárodné sťahovanie',
     readingTime: 7,
     sections: [
@@ -208,7 +208,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Ako bezpečne zabaliť porcelán, sklo a obrazy pri sťahovaní? Profesionálne techniky a materiály.',
     date: '2024-02-07',
     keywords: ['balenie krehkých vecí', 'sťahovanie porcelánu', 'balenie obrazov bratislava'],
-    image: unsplash('photo-1607402450125-364c1f9cbb53'),
+    image: unsplash('photo-1484154218962-a197022b5858'),
     imageAlt: 'Starostlivé balenie krehkého porcelánu pred sťahovaním',
     readingTime: 5,
     sections: [
@@ -236,7 +236,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Potrebujete sklad medzi dvoma bytmi? Ako funguje sťahovanie so skladovaním v Bratislave a koľko to stojí.',
     date: '2024-02-08',
     keywords: ['skladovanie bratislava', 'sťahovanie so skladom', 'krátkodobý sklad'],
-    image: unsplash('photo-1586528116493-48b80e1f2924'),
+    image: unsplash('photo-1600210492486-724fe5c67fb0'),
     imageAlt: 'Skladový priestor na dočasné uskladnenie nábytku v Bratislave',
     readingTime: 5,
     sections: [
@@ -264,7 +264,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Dážď alebo sneh v deň sťahovania? Ako chránime nábytok a zabezpečíme bezpečnosť v zlom počasí.',
     date: '2024-02-09',
     keywords: ['sťahovanie počasie', 'sťahovanie zima bratislava', 'sťahovanie za dažďa'],
-    image: unsplash('photo-1428908728789-d2d25ccad1cc'),
+    image: unsplash('photo-1503387762-592deb58ef4e'),
     imageAlt: 'Sťahovanie v daždivom počasí s ochranou nábytku',
     readingTime: 4,
     sections: [
@@ -292,7 +292,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Klavír váži 200–300 kg. Ako bezpečne sťahujeme pianína a grand pianá v Bratislave a koľko to stojí.',
     date: '2024-02-10',
     keywords: ['sťahovanie klavíra bratislava', 'presun pianína', 'ťažké predmety sťahovanie'],
-    image: unsplash('photo-1520523839897-bd0b306f6d3a'),
+    image: unsplash('photo-1513584684374-8bab748fbf90'),
     imageAlt: 'Klavír pripravený na profesionálne sťahovanie v Bratislave',
     readingTime: 5,
     sections: [
@@ -320,7 +320,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Sťahujete sa z internátu alebo privátu v Bratislave? Rýchle a cenovo dostupné študentské sťahovanie.',
     date: '2024-02-11',
     keywords: ['študentské sťahovanie bratislava', 'sťahovanie internát', 'lacné sťahovanie'],
-    image: unsplash('photo-1523050854058-8df90110c9f1'),
+    image: unsplash('photo-1505693416388-ac5ce068fe85'),
     imageAlt: 'Študenti pri sťahovaní z internátu v Bratislave',
     readingTime: 4,
     sections: [
@@ -404,7 +404,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Potrebujete sklad a expedíciu pre e-shop v Bratislave? Fulfillment služby od prevzatia po doručenie.',
     date: '2024-02-14',
     keywords: ['fulfillment bratislava', 'sklad e-shop', 'logistika bratislava'],
-    image: unsplash('photo-1553413077-190aee5ab193'),
+    image: unsplash('photo-1551288049-bebda4e38f71'),
     imageAlt: 'Skladové regály s tovarom pre e-shop v Bratislave',
     readingTime: 5,
     sections: [
@@ -432,7 +432,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Sťahujete sa do Bratislavy zo zahraničia? Relocation služby, tipy na štvrte a praktická pomoc pre expatov.',
     date: '2024-02-15',
     keywords: ['relocation bratislava', 'sťahovanie expatov', 'presťahovanie do bratislavy'],
-    image: unsplash('photo-1568605114967-a06134f29622'),
+    image: unsplash('photo-1600585154340-be6161a56a0c'),
     imageAlt: 'Pohľad na Bratislavu — sťahovanie a relocation pre expatov',
     readingTime: 6,
     sections: [
@@ -460,7 +460,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Sťahujete sa s deťmi? Praktické tipy, hry a plán, ako urobiť sťahovanie v Bratislave zábavou pre celú rodinu.',
     date: '2024-02-16',
     keywords: ['sťahovanie s deťmi', 'sťahovanie rodina bratislava', 'presťahovanie s rodinou'],
-    image: unsplash('photo-1511894834560-91a613246c69'),
+    image: unsplash('photo-1600607687939-ce8a6c25118c'),
     imageAlt: 'Rodina s deťmi pri sťahovaní do nového domu v Bratislave',
     readingTime: 4,
     sections: [
@@ -516,7 +516,7 @@ export const posts: BlogPost[] = [
     excerpt: 'Aktuálny cenník sťahovania v Bratislave 2024 — hodinové sadzby, doplnky a čo je v cene zahrnuté.',
     date: '2024-02-18',
     keywords: ['cenník sťahovania 2024', 'sťahovanie bratislava cena', 'hodinová sadzba sťahovanie'],
-    image: unsplash('photo-1554224155-6726b3ff84f4'),
+    image: unsplash('photo-1450101499163-c8848c66ca85'),
     imageAlt: 'Kalkulácia ceny sťahovania v Bratislave',
     readingTime: 6,
     sections: [
