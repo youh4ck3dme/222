@@ -1,26 +1,23 @@
 import Link from 'next/link';
 import { memo } from 'react';
 import { posts } from '@/data/posts';
+import { BlogCard } from '@/components/BlogCard';
 
 const BlogListComponent = () => (
-  <section className="section">
-    <h2>Obsahová stratégia (20+ článkov)</h2>
-    <p>Long-tail kľúčové slová zamerané na Bratislavu a okolie.</p>
-    <div style={{ display: 'grid', gap: '1rem', gridTemplateColumns: 'repeat(auto-fit,minmax(260px,1fr))' }}>
-      {posts.map((post) => (
-        <article key={post.slug} style={{ background: '#fff', borderRadius: '1rem', padding: '1rem' }}>
-          <h3>{post.title}</h3>
-          <p>{post.description}</p>
-          <small>{new Date(post.date).toLocaleDateString('sk-SK')}</small>
-          <div style={{ marginTop: '0.5rem', display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-            {post.keywords.map((keyword) => (
-              <span key={keyword} style={{ background: 'var(--bg)', padding: '0.25rem 0.5rem', borderRadius: '999px', fontSize: '0.75rem' }}>
-                #{keyword}
-              </span>
-            ))}
-          </div>
-          <Link href={`/blog/${post.slug}`}>Čítať viac</Link>
-        </article>
+  <section className="section blog-section">
+    <div className="blog-section__header">
+      <h2>Blog o sťahovaní v Bratislave</h2>
+      <p>
+        Praktické rady, cenníky a tipy pre sťahovanie bytov, domov a kancelárií v Bratislave a okolí.
+        Obsah optimalizovaný pre lokálne vyhľadávanie na Google.sk.
+      </p>
+      <Link href="/blog" className="blog-section__all-link">
+        Všetky články ({posts.length}) →
+      </Link>
+    </div>
+    <div className="blog-grid">
+      {posts.slice(0, 6).map((post) => (
+        <BlogCard key={post.slug} post={post} />
       ))}
     </div>
   </section>
